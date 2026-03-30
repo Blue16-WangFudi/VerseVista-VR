@@ -1,0 +1,9 @@
+POST http://localhost:5000/api/chat/generate-response
+Content-Type: application/json
+
+{
+  "sessionId": "919a669d-f675-4a23-ae5d-ae6ae9d2e481",
+  "systemPrompt": "",
+  "prompt": "hello",
+  "type": 1
+}
